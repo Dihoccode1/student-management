@@ -15,6 +15,10 @@
 - PostgreSQL.
 - Npgsql 11 để kết nối PostgreSQL.
 
+## Hướng dẫn chạy sau khi tải mã nguồn
+
+Xem hướng dẫn từng bước trong [HUONG_DAN_CHAY.md](HUONG_DAN_CHAY.md), từ cài đặt công cụ, clone/pull mã nguồn, tạo database đến chạy ứng dụng.
+
 ## Chuẩn bị database
 
 1. Cài PostgreSQL và mở pgAdmin.
@@ -32,7 +36,7 @@ Nếu muốn tránh ghi mật khẩu trong mã nguồn, hãy đặt biến môi 
 
 ## Chạy ứng dụng
 
-1. Mở `StudentManagement.csproj` bằng Visual Studio 2022 có cài workload **.NET desktop development**, hoặc mở terminal tại thư mục dự án.
+1. Mở `StudentManagement.csproj` bằng Visual Studio 2026 phiên bản 18.0 trở lên có cài workload **.NET desktop development**, hoặc mở terminal tại thư mục dự án và cài .NET 10 SDK.
 2. Lần đầu chạy, máy cần Internet để tải thư viện Npgsql từ NuGet.
 3. Chạy lệnh:
 
